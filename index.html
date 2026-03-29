@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripPilot | Explore the World Differently</title>
+    <meta name="description" content="Discover breathtaking destinations and exclusive travel packages with TripPilot. Your journey starts here.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i data-lucide="plane"></i>
+                <span>TripPilot</span>
+            </div>
+            <ul id="nav-ul">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#booking" class="btn-primary">Book Now</a></li>
+            </ul>
+            <div class="music-control">
+                <button id="music-btn" title="Toggle Music">
+                    <i data-lucide="volume-x"></i>
+                </button>
+                <audio id="bg-music" loop>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+                    <!-- Melodic Instrumental Ambient Track -->
+                </audio>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="video-container">
+                <video autoplay muted loop playsinline id="hero-video">
+                    <source src="aeroplane video.mp4" type="video/mp4">
+                    <!-- Fallback -->
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-top-view-of-a-beach-with-turquoise-water-4402-large.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <!-- Decorative Floating Elements -->
+            <div class="hero-glow"></div>
+            <div class="floating-item item-1">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=200&auto=format&fit=crop" alt="Paris">
+            </div>
+            <div class="floating-item item-2">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=200&auto=format&fit=crop" alt="Maldives">
+            </div>
+            <div class="floating-item item-3">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=200&auto=format&fit=crop" alt="Kyoto">
+            </div>
+            <div class="floating-item item-4">
+                <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?q=80&w=200&auto=format&fit=crop" alt="Swiss Alps">
+            </div>
+
+            <div class="hero-content container">
+                <div class="hero-glass-card fade-in">
+                    <h1 class="fade-in">Travel Beyond Boundaries</h1>
+                    <p class="fade-in">Discover extraordinary destinations curated just for you.</p>
+                </div>
+                
+                <div class="search-bar fade-in">
+                    <div class="search-input">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <label>Destination</label>
+                            <input type="text" placeholder="Where to?">
+                        </div>
+                    </div>
+                    <div class="search-input">
+                        <i data-lucide="calendar"></i>
+                        <div>
+                            <label>Date</label>
+                            <input type="date">
+                        </div>
+                    </div>
+                    <div class="search-input">
+                        <i data-lucide="users"></i>
+                        <div>
+                            <label>Travelers</label>
+                            <input type="number" placeholder="2" min="1">
+                        </div>
+                    </div>
+                    <button class="search-btn"><i data-lucide="search"></i> Search</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="destinations" class="destinations container section-padding reveal">
+            <div class="section-header">
+                <h2>Popular Destinations</h2>
+                <p>Most loved places by our global community</p>
+            </div>
+            <div class="destinations-grid" id="destinations-grid">
+                <!-- Destinations will be injected here -->
+            </div>
+        </section>
+
+        <section id="packages" class="packages section-padding accent-bg reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Packages</h2>
+                    <p>All-inclusive deals for your next adventure</p>
+                </div>
+                <div class="packages-grid" id="packages-grid">
+                    <!-- Packages will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials section-padding reveal">
+            <div class="video-container">
+                <video autoplay muted loop playsinline id="testimonials-video">
+                    <source src="front voideo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="container relative z-10">
+                <div class="section-header">
+                    <h2 class="text-white">What Travelers Say</h2>
+                    <p class="text-white-muted">Real stories from our happy explorers</p>
+                </div>
+                <div class="testimonials-slider">
+                    <!-- Testimonials injected here -->
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking section-padding reveal">
+            <div class="container booking-container">
+                <div class="booking-info">
+                    <h2>Ready to start your journey?</h2>
+                    <p>Fill out the form and our travel experts will get back to you within 24 hours.</p>
+                    <ul class="benefits">
+                        <li><i data-lucide="check-circle"></i> 24/7 Premium Support</li>
+                        <li><i data-lucide="check-circle"></i> Flexible Cancellations</li>
+                        <li><i data-lucide="check-circle"></i> Price Match Guarantee</li>
+                    </ul>
+                </div>
+                <form class="booking-form glass">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="">Select Destination</option>
+                            <option value="santorini">Santorini, Greece</option>
+                            <option value="bali">Bali, Indonesia</option>
+                            <option value="swiss">Swiss Alps</option>
+                            <option value="kyoto">Kyoto, Japan</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">Request a Quote</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="section-padding">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i data-lucide="plane"></i>
+                    <span>TripPilot</span>
+                </div>
+                <p>Your premier partner for luxury and adventure travel worldwide.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Get exclusive travel tips and deals.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email">
+                    <button><i data-lucide="send"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 TripPilot. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
